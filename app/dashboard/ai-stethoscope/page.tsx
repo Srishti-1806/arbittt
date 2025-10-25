@@ -1,6 +1,4 @@
-import dynamic from "next/dynamic"
-
-const AIStethoscope = dynamic(() => import("@/components/ai-stethoscope"), { ssr: false })
+import AIStethoscope from "@/components/ai-stethoscope"
 
 export default function AIStethoscopePage() {
   return (
