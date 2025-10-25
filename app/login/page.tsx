@@ -16,8 +16,6 @@ const formSchema = z.object({
   password: z.string().min(1, { message: "Password is required." }),
 })
 
-"use client"
-
 export default function Login() {
   const [isLoading, setIsLoading] = useState(false)
 
